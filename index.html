@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Bike Racing 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="hud">
+        <div class="stat">🏁 Score: <span id="score">0</span></div>
+        <div class="stat">⚡ Speed: <span id="speed">0</span> km/h</div>
+        <div class="stat">❤️ Lives: <span id="lives">3</span></div>
+    </div>
+
+    <div id="startScreen" class="screen">
+        <h1>🏍️ BIKE RACING</h1>
+        <p>Ultimate Highway Adventure</p>
+        <button id="startBtn">START GAME</button>
+        <p class="instructions">
+            Use ← → to steer<br>
+            Use ↑ to accelerate<br>
+            Use ↓ to brake
+        </p>
+    </div>
+
+    <div id="gameOver" class="screen hidden">
+        <h1>GAME OVER!</h1>
+        <p>Your Score: <span id="finalScore">0</span></p>
+        <button id="restartBtn">PLAY AGAIN</button>
+    </div>
+
+    <div id="mobileControls">
+        <button id="leftBtn">◀</button>
+        <button id="brakeBtn">▼</button>
+        <button id="accelerateBtn">▲</button>
+        <button id="rightBtn">▶</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
